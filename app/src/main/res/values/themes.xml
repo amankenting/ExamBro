@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ExamBro" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#1E3A8A</item>
+        <item name="colorPrimaryDark">#1E3A8A</item>
+        <item name="colorAccent">#1E3A8A</item>
+    </style>
+</resources>
